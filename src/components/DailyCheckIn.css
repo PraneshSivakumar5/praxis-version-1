@@ -1,0 +1,179 @@
+/* ==========================================
+   DAILY CHECK-IN (Accountability)
+   ========================================== */
+.checkin-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+    padding: var(--space-lg);
+}
+
+.checkin-header {
+    margin-bottom: var(--space-md);
+}
+
+.checkin-title {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin: 0 0 4px 0;
+}
+
+.checkin-subtitle {
+    font-size: 0.8125rem;
+    color: var(--text-tertiary);
+    margin: 0;
+}
+
+/* Return message banner */
+.checkin-return-banner {
+    background: rgba(30, 41, 59, 0.5);
+    border: 1px solid rgba(100, 116, 139, 0.3);
+    border-radius: var(--radius-md);
+    padding: var(--space-sm) var(--space-md);
+    margin-bottom: var(--space-md);
+}
+
+.checkin-return-banner p {
+    font-size: 0.8125rem;
+    color: #94a3b8;
+    margin: 0;
+    line-height: 1.5;
+}
+
+.checkin-return-banner p strong {
+    color: #60a5fa;
+}
+
+/* Toggle list */
+.checkin-toggles {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: var(--space-md);
+}
+
+.checkin-toggle {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 48px;
+    width: 100%;
+    padding: 10px 16px;
+    border-radius: var(--radius-md);
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    text-align: left;
+    font-size: 0.875rem;
+    line-height: 1.4;
+}
+
+.checkin-toggle-off {
+    background: rgba(51, 65, 85, 0.4);
+    border-color: rgba(71, 85, 105, 0.5);
+    color: #94a3b8;
+}
+
+.checkin-toggle-off:hover {
+    background: rgba(51, 65, 85, 0.6);
+    border-color: rgba(71, 85, 105, 0.7);
+}
+
+.checkin-toggle-on {
+    background: rgba(59, 130, 246, 0.15);
+    border-color: rgba(59, 130, 246, 0.4);
+    color: #e2e8f0;
+}
+
+.checkin-toggle-on:hover {
+    background: rgba(59, 130, 246, 0.2);
+}
+
+.checkin-toggle-indicator {
+    width: 24px;
+    height: 24px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: all 0.15s ease;
+}
+
+.checkin-toggle-off .checkin-toggle-indicator {
+    background: rgba(71, 85, 105, 0.5);
+    border: 1px solid rgba(100, 116, 139, 0.4);
+}
+
+.checkin-toggle-on .checkin-toggle-indicator {
+    background: #3b82f6;
+    border: 1px solid #3b82f6;
+    color: #fff;
+}
+
+.checkin-toggle-label {
+    flex: 1;
+}
+
+/* Details disclosure */
+.checkin-details-toggle {
+    background: none;
+    border: none;
+    color: var(--text-tertiary);
+    font-size: 0.75rem;
+    cursor: pointer;
+    padding: 8px 0;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: var(--space-sm);
+    transition: color 0.15s;
+}
+
+.checkin-details-toggle:hover {
+    color: var(--text-secondary);
+}
+
+.checkin-details-content {
+    background: rgba(30, 41, 59, 0.3);
+    border-radius: var(--radius-md);
+    padding: var(--space-md);
+    margin-bottom: var(--space-md);
+    border: 1px solid rgba(51, 65, 85, 0.4);
+}
+
+/* Submit button */
+.checkin-submit {
+    width: 100%;
+    margin-top: var(--space-sm);
+}
+
+/* Confirmation screen */
+.checkin-confirmation {
+    text-align: center;
+    padding: var(--space-md) 0;
+}
+
+.checkin-confirmation-score {
+    margin: var(--space-md) 0;
+}
+
+.checkin-confirmation-text {
+    font-size: 0.875rem;
+    color: #94a3b8;
+    margin: var(--space-sm) 0;
+    line-height: 1.6;
+}
+
+.checkin-confirmation-verdict {
+    font-size: 0.8125rem;
+    color: #cbd5e1;
+    margin-top: var(--space-md);
+    line-height: 1.6;
+    font-style: normal;
+}
+
+.checkin-done-btn {
+    margin-top: var(--space-lg);
+}

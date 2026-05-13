@@ -1,0 +1,193 @@
+/* ==========================================
+   PROGRESS VIEW
+   ========================================== */
+.progress-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+    padding: var(--space-lg);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.progress-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: var(--space-md);
+}
+
+.progress-title {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin: 0 0 4px 0;
+}
+
+.progress-subtitle {
+    font-size: 0.8125rem;
+    color: var(--text-tertiary);
+    margin: 0;
+}
+
+/* Score display container */
+.progress-score-container {
+    text-align: center;
+    padding: var(--space-md) 0;
+    margin-bottom: var(--space-sm);
+}
+
+.progress-trend-detail {
+    font-size: 0.8125rem;
+    color: #94a3b8;
+    margin: var(--space-sm) 0 0;
+}
+
+/* Recovery Banner */
+.recovery-banner {
+    background: rgba(30, 41, 59, 0.5);
+    border: 1px solid rgba(51, 65, 85, 0.8);
+    border-radius: var(--radius-md);
+    padding: var(--space-md);
+    margin-top: var(--space-md);
+}
+
+.recovery-banner-title {
+    font-size: 0.875rem;
+    color: #cbd5e1;
+    margin: 0 0 4px;
+}
+
+.recovery-banner-text {
+    font-size: 0.875rem;
+    color: #60a5fa;
+    margin: 0 0 4px;
+}
+
+.recovery-banner-action {
+    font-size: 0.75rem;
+    color: #64748b;
+    margin: 0;
+}
+
+/* Cohort Comparison */
+.cohort-container {
+    margin-top: var(--space-lg);
+    padding: var(--space-md);
+    background: rgba(30, 41, 59, 0.3);
+    border-radius: var(--radius-md);
+    flex-grow: 1; /* push weekly review button down */
+}
+
+.cohort-label {
+    font-size: 0.75rem;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin: 0 0 12px;
+}
+
+.cohort-bars {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.cohort-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.cohort-bar-wrapper {
+    flex: 1;
+    height: 8px;
+    background: transparent;
+}
+
+.cohort-bar {
+    height: 100%;
+    border-radius: 4px;
+}
+
+.cohort-bar-batch {
+    background: #475569;
+}
+
+.cohort-bar-you {
+    background: #3b82f6;
+}
+
+.cohort-text {
+    font-size: 0.75rem;
+    width: 65px; /* fixed width for alignment */
+    white-space: nowrap;
+}
+
+.cohort-text-batch {
+    color: #94a3b8;
+}
+
+.cohort-text-you {
+    color: #60a5fa;
+}
+
+.cohort-footer {
+    font-size: 0.75rem;
+    color: #64748b;
+    margin: 12px 0 0;
+    font-style: italic;
+}
+
+/* Weekly Summary */
+.weekly-summary-btn {
+    width: 100%;
+    margin-top: var(--space-lg);
+}
+
+.weekly-summary-container {
+    margin-top: var(--space-lg);
+    padding-top: var(--space-lg);
+    border-top: 1px solid var(--border-subtle);
+}
+
+.weekly-verdict {
+    font-size: 0.875rem;
+    color: #cbd5e1;
+    margin: 0 0 var(--space-md);
+    line-height: 1.5;
+}
+
+.weekly-heatmap {
+    display: flex;
+    gap: 4px;
+    margin-bottom: var(--space-md);
+}
+
+.weekly-heatmap-day {
+    flex: 1;
+    height: 12px;
+    border-radius: 2px;
+}
+
+.weekly-insight {
+    font-size: 0.8125rem;
+    color: #94a3b8;
+    margin: 0 0 var(--space-md);
+    font-style: italic;
+}
+
+.weekly-action {
+    background: rgba(59, 130, 246, 0.1);
+    border: 1px solid rgba(59, 130, 246, 0.2);
+    border-radius: var(--radius-sm);
+    padding: var(--space-sm) var(--space-md);
+}
+
+.weekly-action p {
+    font-size: 0.8125rem;
+    color: #60a5fa;
+    margin: 0;
+    line-height: 1.4;
+}

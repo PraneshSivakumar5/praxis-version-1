@@ -1,0 +1,548 @@
+/* ============================================
+   ANALYTICS STYLES
+   ============================================ */
+
+/* Hero Score */
+.analytics-hero {
+    margin-bottom: var(--space-lg);
+}
+
+.hero-score-section {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xl);
+}
+
+.hero-score-ring {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 4px solid;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.hero-score-value {
+    font-size: var(--font-size-4xl);
+    font-weight: 900;
+    font-family: var(--font-mono);
+    line-height: 1;
+}
+
+.hero-score-label {
+    font-size: 10px;
+    color: var(--text-tertiary);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-weight: 600;
+}
+
+.hero-score-info {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.hero-score-desc {
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+    max-width: 500px;
+    line-height: 1.6;
+}
+
+/* Analytics Grid */
+.analytics-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-lg);
+}
+
+.analytics-insights {
+    grid-column: 1 / -1;
+}
+
+/* Weekly Chart */
+.analytics-weekly-chart {
+    display: flex;
+    gap: var(--space-sm);
+    align-items: flex-end;
+    padding-top: var(--space-md);
+}
+
+.analytics-bar-col {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-xs);
+}
+
+.analytics-bar-stack {
+    width: 100%;
+    height: 140px;
+    display: flex;
+    align-items: flex-end;
+}
+
+.analytics-bar-bg {
+    width: 100%;
+    height: 100%;
+    background: var(--bg-tertiary);
+    border-radius: var(--radius-sm);
+    display: flex;
+    align-items: flex-end;
+    overflow: hidden;
+}
+
+.analytics-bar-fill {
+    width: 100%;
+    background: var(--accent-gradient);
+    border-radius: var(--radius-sm);
+    transition: height var(--transition-slow);
+    min-height: 2px;
+}
+
+.analytics-bar-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.analytics-bar-day {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-secondary);
+}
+
+.analytics-bar-date {
+    font-size: 10px;
+    color: var(--text-tertiary);
+}
+
+.analytics-bar-rate {
+    font-size: 10px;
+    font-family: var(--font-mono);
+    font-weight: 600;
+    color: var(--text-tertiary);
+}
+
+/* Heatmap */
+.heatmap-legend {
+    display: flex;
+    gap: var(--space-md);
+}
+
+.heatmap-legend-item {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 11px;
+    color: var(--text-secondary);
+}
+
+.heatmap-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 2px;
+}
+
+.heatmap-strong {
+    background: var(--color-success);
+}
+
+.heatmap-moderate {
+    background: var(--color-warning);
+}
+
+.heatmap-weak {
+    background: var(--color-danger);
+}
+
+.heatmap-untouched {
+    background: var(--text-muted);
+}
+
+.heatmap-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: var(--space-sm);
+    margin-top: var(--space-md);
+}
+
+.heatmap-cell {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-md);
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-subtle);
+    transition: all var(--transition-fast);
+    text-align: center;
+    gap: 2px;
+}
+
+.heatmap-cell:hover {
+    transform: scale(1.03);
+}
+
+.heatmap-cell.heatmap-strong {
+    background: var(--color-success-bg);
+    border-color: var(--color-success-border);
+}
+
+.heatmap-cell.heatmap-moderate {
+    background: var(--color-warning-bg);
+    border-color: var(--color-warning-border);
+}
+
+.heatmap-cell.heatmap-weak {
+    background: var(--color-danger-bg);
+    border-color: var(--color-danger-border);
+}
+
+.heatmap-cell.heatmap-untouched {
+    background: var(--bg-glass);
+}
+
+.heatmap-name {
+    font-size: var(--font-size-xs);
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.heatmap-pct {
+    font-size: var(--font-size-xl);
+    font-weight: 800;
+    font-family: var(--font-mono);
+    color: var(--text-primary);
+    line-height: 1;
+}
+
+.heatmap-detail {
+    font-size: 10px;
+    color: var(--text-tertiary);
+}
+
+/* Insights */
+.insights-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.insight-item {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-sm);
+    padding: var(--space-md);
+    border-radius: var(--radius-md);
+    font-size: var(--font-size-sm);
+    line-height: 1.5;
+}
+
+.insight-item svg {
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.insight-success {
+    background: var(--color-success-bg);
+    border: 1px solid var(--color-success-border);
+    color: var(--color-success);
+}
+
+.insight-warning {
+    background: var(--color-warning-bg);
+    border: 1px solid var(--color-warning-border);
+    color: var(--color-warning);
+}
+
+.insight-danger {
+    background: var(--color-danger-bg);
+    border: 1px solid var(--color-danger-border);
+    color: var(--color-danger);
+}
+
+.insight-info {
+    background: var(--color-info-bg);
+    border: 1px solid rgba(59, 130, 246, 0.2);
+    color: var(--color-info);
+}
+
+.insight-item strong {
+    color: inherit;
+}
+
+.insight-item span {
+    color: var(--text-secondary);
+}
+
+@media (max-width: 1024px) {
+    .analytics-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .analytics-insights {
+        grid-column: 1;
+    }
+
+    .hero-score-section {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+
+    .heatmap-legend {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-score-ring {
+        width: 80px;
+        height: 80px;
+        border-width: 3px;
+    }
+
+    .hero-score-value {
+        font-size: var(--font-size-3xl);
+    }
+
+    .hero-score-desc {
+        font-size: var(--font-size-xs);
+    }
+
+    .analytics-weekly-chart {
+        gap: var(--space-xs);
+    }
+
+    .analytics-bar-stack {
+        height: 100px;
+    }
+
+    .analytics-bar-day {
+        font-size: 10px;
+    }
+
+    .heatmap-grid {
+        grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    }
+
+    .heatmap-cell {
+        padding: var(--space-sm);
+    }
+
+    .heatmap-pct {
+        font-size: var(--font-size-lg);
+    }
+
+    .insight-item {
+        font-size: var(--font-size-xs);
+        padding: var(--space-sm);
+    }
+
+    .mock-detail-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ============================================
+   DISCIPLINE TREND CHART
+   ============================================ */
+.trend-chart {
+    display: flex;
+    gap: var(--space-sm);
+    height: 120px;
+    padding-top: var(--space-sm);
+}
+
+.trend-y-axis {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 28px;
+    flex-shrink: 0;
+}
+
+.trend-y-axis span {
+    font-size: 9px;
+    font-family: var(--font-mono);
+    color: var(--text-muted);
+    text-align: right;
+}
+
+.trend-bars {
+    flex: 1;
+    display: flex;
+    align-items: flex-end;
+    gap: 2px;
+}
+
+.trend-bar {
+    flex: 1;
+    background: linear-gradient(to top, var(--accent-primary), var(--accent-primary-light));
+    border-radius: 2px 2px 0 0;
+    min-height: 2px;
+    transition: all var(--transition-fast);
+    opacity: 0.7;
+}
+
+.trend-bar:hover {
+    opacity: 1;
+    transform: scaleY(1.05);
+    transform-origin: bottom;
+}
+
+.trend-x-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 9px;
+    font-family: var(--font-mono);
+    color: var(--text-muted);
+    padding-left: 36px;
+    margin-top: 4px;
+}
+
+/* ============================================
+   SUBJECT TIME DISTRIBUTION
+   ============================================ */
+.dist-chart {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+    padding-top: var(--space-sm);
+}
+
+.dist-row {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+}
+
+.dist-label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    width: 140px;
+    flex-shrink: 0;
+}
+
+.dist-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.dist-name {
+    font-size: var(--font-size-xs);
+    color: var(--text-primary);
+    font-weight: 500;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.dist-bar-wrapper {
+    flex: 1;
+    height: 10px;
+    background: var(--bg-secondary);
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+}
+
+.dist-bar-fill {
+    height: 100%;
+    border-radius: var(--radius-sm);
+    transition: width var(--transition-slow);
+    min-width: 4px;
+}
+
+.dist-value {
+    font-size: var(--font-size-xs);
+    font-family: var(--font-mono);
+    font-weight: 600;
+    color: var(--text-secondary);
+    min-width: 56px;
+    text-align: right;
+}
+
+.dist-pct {
+    color: var(--text-tertiary);
+    font-weight: 400;
+}
+
+/* ============================================
+   MOCK SCORE PROGRESSION
+   ============================================ */
+.mock-trend-chart {
+    padding-top: var(--space-sm);
+}
+
+.mock-trend-bars {
+    display: flex;
+    gap: var(--space-sm);
+    align-items: flex-end;
+    height: 140px;
+}
+
+.mock-trend-col {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    min-width: 0;
+}
+
+.mock-trend-bar-wrapper {
+    width: 100%;
+    height: 100px;
+    background: var(--bg-secondary);
+    border-radius: var(--radius-sm);
+    display: flex;
+    align-items: flex-end;
+    overflow: hidden;
+}
+
+.mock-trend-bar-fill {
+    width: 100%;
+    border-radius: var(--radius-sm);
+    transition: height var(--transition-slow);
+    min-height: 4px;
+}
+
+.mock-trend-pct {
+    font-size: 11px;
+    font-family: var(--font-mono);
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.mock-trend-label {
+    font-size: 9px;
+    color: var(--text-muted);
+    font-family: var(--font-mono);
+}
+
+@media (max-width: 768px) {
+    .dist-label {
+        width: 100px;
+    }
+
+    .trend-chart {
+        height: 80px;
+    }
+
+    .mock-trend-bars {
+        height: 100px;
+    }
+
+    .mock-trend-bar-wrapper {
+        height: 70px;
+    }
+}
